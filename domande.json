@@ -695,7 +695,7 @@
         "Usare una camera ottica"
       ],
       "why": "Canova inizia con piccoli modelli in argilla.",
-      "img": "grazie"
+      "img": "bozzetto"
     },
     {
       "q": "Che cos’è un bozzetto?",
@@ -706,7 +706,7 @@
         "Una fotografia"
       ],
       "why": "Il bozzetto è il modello iniziale fatto in argilla.",
-      "img": "grazie"
+      "img": "bozzetto"
     },
     {
       "q": "Dopo il bozzetto in argilla, quale modello prepara Canova?",
@@ -717,7 +717,7 @@
         "Una scalinata"
       ],
       "why": "Dopo l’argilla prepara un modello in gesso a grandezza definitiva.",
-      "img": "grazie"
+      "img": "modello-gesso"
     },
     {
       "q": "A cosa servono i chiodini nel modello in gesso?",
@@ -728,7 +728,7 @@
         "A fissare uno specchio"
       ],
       "why": "I chiodini sono punti di riferimento per trasferire le misure.",
-      "img": "grazie"
+      "img": "modello-gesso"
     },
     {
       "q": "Quale strumento aiuta a trasferire le misure sul marmo?",
@@ -739,7 +739,7 @@
         "La macchina fotografica"
       ],
       "why": "Il telaio metrato serve a riportare le misure del gesso sul marmo.",
-      "img": "grazie"
+      "img": "telaio-metrato"
     },
     {
       "q": "Quale altro strumento usa Canova con il telaio metrato?",
@@ -750,7 +750,7 @@
         "Le lenti della camera ottica"
       ],
       "why": "Il materiale indica i compassi per riportare le misure.",
-      "img": "grazie"
+      "img": "telaio-metrato"
     },
     {
       "q": "Qual è l’ultima fase del lavoro di Canova?",
@@ -783,7 +783,7 @@
         "Prima la pittura a olio"
       ],
       "why": "Canova inizia con il bozzetto in argilla, poi crea il gesso.",
-      "img": "grazie"
+      "img": "bozzetto"
     },
     {
       "q": "Quale modello usa Canova per copiare le misure?",
@@ -794,7 +794,7 @@
         "La Fontana di Trevi"
       ],
       "why": "Le misure sono prese dal modello in gesso con i chiodini.",
-      "img": "grazie"
+      "img": "modello-gesso"
     },
     {
       "q": "Che cosa cercano le figure scolpite da Canova?",
