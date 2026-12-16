@@ -1,14 +1,14 @@
 {
   "generale": [
     {
-      "q": "In quale secolo nasce lo stile Rococò?",
-      "a": "Nel Settecento",
+      "q": "Come cambia la spettacolarità del Barocco nel Rococò?",
+      "a": "Diventa più leggera ed elegante",
       "w": [
-        "Nel Cinquecento",
-        "Nel Novecento",
-        "Nel Medioevo"
+        "Diventa più severa e geometrica",
+        "Scompare ogni decorazione",
+        "Si concentra sul sacrificio per la patria"
       ],
-      "why": "Il Rococò nasce nella prima metà del Settecento.",
+      "why": "Il Rococò conserva la spettacolarità del Barocco, ma la rende più leggera.",
       "img": "versailles"
     },
     {
@@ -23,14 +23,14 @@
       "img": "versailles"
     },
     {
-      "q": "Quali colori sono tipici del Rococò?",
-      "a": "Colori chiari e pastello",
+      "q": "Quale combinazione riconosceresti in un ambiente rococò?",
+      "a": "Colori pastello, oro e specchi",
       "w": [
-        "Solo nero e grigio",
-        "Solo colori scuri",
-        "Solo rosso e nero"
+        "Marmo bianco e forme essenziali",
+        "Sfondi scuri e luce laterale",
+        "Linee semplici e decorazioni ridotte"
       ],
-      "why": "Il Rococò usa spesso colori chiari e pastello.",
+      "why": "Colori chiari, oro e specchi caratterizzano gli ambienti rococò.",
       "img": "versailles"
     },
     {
@@ -56,14 +56,14 @@
       "img": "versailles"
     },
     {
-      "q": "Che cosa abbonda negli ambienti rococò?",
-      "a": "Specchi e decorazioni dorate",
+      "q": "Quale differenza distingue il Rococò dal Neoclassicismo?",
+      "a": "Il Rococò privilegia la decorazione, il Neoclassicismo l’ordine",
       "w": [
-        "Pavimenti di asfalto",
-        "Muri di cemento grezzo",
-        "Finestre senza vetri"
+        "Entrambi rifiutano le decorazioni",
+        "Il Rococò ricerca soprattutto la semplicità classica",
+        "Il Neoclassicismo privilegia oro e specchi"
       ],
-      "why": "Nel Rococò compaiono spesso oro, specchi e decorazioni.",
+      "why": "Il Rococò ricerca eleganza decorativa; il Neoclassicismo ordine e armonia.",
       "img": "versailles"
     },
     {
@@ -144,14 +144,14 @@
       "img": "canaletto"
     },
     {
-      "q": "Chi partecipava soprattutto al Grand Tour?",
-      "a": "Giovani ricchi",
+      "q": "Perché il Grand Tour favorisce il Vedutismo?",
+      "a": "I viaggiatori desiderano ricordi delle città visitate",
       "w": [
-        "Solo i pittori di corte",
-        "Solo gli operai",
-        "Solo i bambini piccoli"
+        "I viaggiatori cercano modelli per statue in marmo",
+        "I pittori vogliono celebrare Napoleone",
+        "I viaggiatori studiano soprattutto le tecniche di scultura"
       ],
-      "why": "Il Grand Tour era fatto soprattutto da giovani benestanti.",
+      "why": "Le vedute erano ricordi delle città visitate durante il Grand Tour.",
       "img": "canaletto"
     },
     {
@@ -199,14 +199,14 @@
       "img": "camera"
     },
     {
-      "q": "A quale periodo appartiene il Neoclassicismo nel materiale?",
-      "a": "Circa 1750–1815",
+      "q": "Quale idea collega Illuminismo e Neoclassicismo?",
+      "a": "La ricerca di ordine attraverso la ragione",
       "w": [
-        "1000–1100",
-        "1500–1550",
-        "1900–1950"
+        "La ricerca di effetti teatrali",
+        "Il gusto per le decorazioni in oro",
+        "La libertà di inventare paesaggi"
       ],
-      "why": "Il materiale colloca il Neoclassicismo circa tra il 1750 e il 1815.",
+      "why": "Il Neoclassicismo è legato all’Illuminismo e all’uso della ragione.",
       "img": "villa"
     },
     {
@@ -232,25 +232,25 @@
       "img": "villa"
     },
     {
-      "q": "Quali scoperte aiutarono a conoscere l’arte antica?",
-      "a": "Gli scavi di Pompei ed Ercolano",
+      "q": "Perché le scoperte archeologiche favoriscono il Neoclassicismo?",
+      "a": "Permettono di conoscere meglio l’arte antica",
       "w": [
-        "La scoperta del telefono",
-        "La costruzione dei grattacieli",
-        "L’invenzione del cinema"
+        "Diffondono il gusto per gli specchi",
+        "Favoriscono i ritratti di Napoleone",
+        "Fanno nascere la decorazione rocaille"
       ],
-      "why": "Le scoperte archeologiche di Pompei ed Ercolano favorirono lo studio dell’antico.",
+      "why": "Le scoperte di Pompei, Ercolano e Villa Adriana aiutano a riscoprire l’antichità.",
       "img": "villa"
     },
     {
-      "q": "Chi ha spiegato l’idea del «bello ideale»?",
-      "a": "Winckelmann",
+      "q": "Che cosa intende Winckelmann per bello ideale?",
+      "a": "Una bellezza perfezionata dall’artista",
       "w": [
-        "Canaletto",
-        "Nicola Salvi",
-        "Francesco De Sanctis"
+        "Una copia esatta di ogni difetto naturale",
+        "Una decorazione ricca di oro",
+        "Una veduta fedele di una città"
       ],
-      "why": "Per Winckelmann la bellezza ideale nasce migliorando la realtà.",
+      "why": "Per Winckelmann l’artista migliora la realtà per raggiungere la bellezza ideale.",
       "img": "grazie"
     },
     {
@@ -278,14 +278,14 @@
   ],
   "david": [
     {
-      "q": "Qual era il lavoro di Jacques-Louis David?",
-      "a": "Pittore",
+      "q": "Quale differenza distingue soprattutto David da Canova?",
+      "a": "David cerca anche un insegnamento morale",
       "w": [
-        "Scultore del marmo",
-        "Architetto della Scala",
-        "Vedutista veneziano"
+        "David ricerca soltanto la bellezza delle forme",
+        "David si dedica soprattutto alle vedute",
+        "David lavora principalmente il marmo"
       ],
-      "why": "Jacques-Louis David era un pittore francese.",
+      "why": "David usa la pittura per trasmettere esempi di coraggio e dovere.",
       "img": "orazi"
     },
     {
@@ -300,14 +300,14 @@
       "img": "orazi"
     },
     {
-      "q": "Dove nasce David?",
-      "a": "A Parigi",
+      "q": "Perché il soggiorno a Roma è importante per David?",
+      "a": "Studia l’arte antica e i maestri italiani",
       "w": [
-        "A Venezia",
-        "A Milano",
-        "A Caserta"
+        "Diventa pittore ufficiale di Napoleone",
+        "Partecipa alla Rivoluzione francese",
+        "Si dedica alla scultura in marmo"
       ],
-      "why": "David nasce a Parigi nel 1748.",
+      "why": "A Roma David studia l’arte greca e romana e i grandi maestri italiani.",
       "img": "orazi"
     },
     {
@@ -322,14 +322,14 @@
       "img": "orazi"
     },
     {
-      "q": "In quale città muore David?",
-      "a": "Bruxelles",
+      "q": "Quale evento precede l’esilio di David a Bruxelles?",
+      "a": "La sconfitta di Napoleone",
       "w": [
-        "Roma",
-        "Napoli",
-        "Milano"
+        "La vittoria del Prix de Rome",
+        "La nascita del Rococò",
+        "La realizzazione del Giuramento degli Orazi"
       ],
-      "why": "David muore in esilio a Bruxelles nel 1825.",
+      "why": "David viene mandato in esilio dopo la sconfitta di Napoleone.",
       "img": "marat"
     },
     {
@@ -366,14 +366,14 @@
       "img": "orazi"
     },
     {
-      "q": "Quale quadro rappresenta tre fratelli romani?",
-      "a": "Il giuramento degli Orazi",
+      "q": "Perché David sceglie il giuramento invece della battaglia?",
+      "a": "Per esaltare il dovere e il sacrificio",
       "w": [
-        "La morte di Marat",
-        "Bonaparte valica le Alpi",
-        "Le Tre Grazie"
+        "Per mostrare soprattutto la violenza",
+        "Per celebrare una vittoria di Napoleone",
+        "Per rappresentare una festa romana"
       ],
-      "why": "Nel Giuramento degli Orazi compaiono tre fratelli romani.",
+      "why": "Il momento del giuramento rende evidente il valore morale della storia.",
       "img": "orazi"
     },
     {
@@ -388,14 +388,14 @@
       "img": "orazi"
     },
     {
-      "q": "Che cosa tiene in mano il padre degli Orazi?",
-      "a": "Le spade",
+      "q": "Quale funzione ha il padre al centro del Giuramento?",
+      "a": "Unisce il gesto dei figli al simbolo delle spade",
       "w": [
-        "Un libro",
-        "Una lettera",
-        "Una corona"
+        "Rappresenta il dolore delle donne",
+        "Celebra la fine della battaglia",
+        "Indica la strada all’esercito"
       ],
-      "why": "Il padre regge le spade davanti ai figli.",
+      "why": "Il padre porge le spade ai figli che giurano di combattere.",
       "img": "orazi"
     },
     {
@@ -410,25 +410,25 @@
       "img": "orazi"
     },
     {
-      "q": "Dove sono le donne nel «Giuramento degli Orazi»?",
-      "a": "A destra",
+      "q": "Quale contrasto emerge tra gli Orazi e le donne?",
+      "a": "La decisione dei fratelli e il dolore delle donne",
       "w": [
-        "In alto sul tetto",
-        "Al centro con le spade",
-        "Non ci sono"
+        "La gioia dei fratelli e la vittoria delle donne",
+        "La paura dei fratelli e il coraggio delle donne",
+        "La calma dei fratelli e la festa delle donne"
       ],
-      "why": "A destra le donne della famiglia piangono.",
+      "why": "I fratelli sono decisi a combattere, mentre le donne piangono rassegnate.",
       "img": "orazi"
     },
     {
-      "q": "Quanti archi compaiono sullo sfondo degli «Orazi»?",
-      "a": "Tre",
+      "q": "Perché lo sfondo del Giuramento è semplice?",
+      "a": "Per concentrare l’attenzione sui personaggi e sui gesti",
       "w": [
-        "Uno",
-        "Cinque",
-        "Dieci"
+        "Per esaltare la ricchezza delle decorazioni",
+        "Per rappresentare una città in dettaglio",
+        "Per mostrare un paesaggio inventato"
       ],
-      "why": "Lo sfondo è semplice, con tre archi.",
+      "why": "Lo sfondo essenziale aiuta a leggere i gesti e il messaggio morale.",
       "img": "orazi"
     },
     {
@@ -476,14 +476,14 @@
       "img": "marat"
     },
     {
-      "q": "Chi uccide Marat?",
-      "a": "Charlotte Corday",
+      "q": "Perché Charlotte Corday non compare nella Morte di Marat?",
+      "a": "David concentra la scena sulla figura di Marat",
       "w": [
-        "Paolina Borghese",
-        "Antonio Canova",
-        "Canaletto"
+        "David vuole celebrare Charlotte Corday",
+        "David rappresenta il momento del giuramento",
+        "David vuole mostrare tutta la stanza reale"
       ],
-      "why": "Marat viene ucciso da Charlotte Corday.",
+      "why": "David elimina la confusione della stanza e concentra l’attenzione sul rivoluzionario.",
       "img": "marat"
     },
     {
@@ -498,14 +498,14 @@
       "img": "marat"
     },
     {
-      "q": "Che cosa si trova a terra nella «Morte di Marat»?",
-      "a": "Un coltello",
+      "q": "Quale effetto produce la luce laterale nella Morte di Marat?",
+      "a": "Rende il corpo solenne e drammatico",
       "w": [
-        "Una corona",
-        "Una ghirlanda",
-        "Una tavolozza d’oro"
+        "Rende la stanza allegra e decorata",
+        "Illumina soprattutto il paesaggio",
+        "Celebra il movimento di un cavallo"
       ],
-      "why": "A terra è visibile il coltello.",
+      "why": "La luce ispirata a Caravaggio illumina il corpo contro lo sfondo scuro.",
       "img": "marat"
     },
     {
@@ -520,25 +520,25 @@
       "img": "marat"
     },
     {
-      "q": "Chi viene ritratto in «Bonaparte valica le Alpi»?",
-      "a": "Napoleone",
+      "q": "Perché compaiono i nomi di Annibale e Carlo Magno sulle rocce?",
+      "a": "Per presentare Napoleone come erede di grandi condottieri",
       "w": [
-        "Marat",
-        "Il padre degli Orazi",
-        "Canova"
+        "Per indicare gli autori del quadro",
+        "Per ricordare i fratelli Orazi",
+        "Per descrivere i luoghi del Grand Tour"
       ],
-      "why": "David raffigura Napoleone mentre attraversa le Alpi.",
+      "why": "I nomi collegano Napoleone ai grandi condottieri del passato.",
       "img": "napoleone"
     },
     {
-      "q": "Su quale animale appare Napoleone nel dipinto?",
-      "a": "Un cavallo rampante",
+      "q": "Quale differenza c’è tra il ritratto di Napoleone e la realtà?",
+      "a": "Nel quadro cavalca un cavallo, nella realtà viaggiò su un mulo",
       "w": [
-        "Un mulo fermo",
-        "Un leone",
-        "Un elefante"
+        "Nel quadro viaggia su un mulo, nella realtà su un cavallo",
+        "Nel quadro è un soldato semplice, nella realtà un pittore",
+        "Nel quadro è a Roma, nella realtà a Versailles"
       ],
-      "why": "Nel dipinto è su un cavallo rampante; nella realtà attraversò le Alpi su un mulo.",
+      "why": "David idealizza Napoleone per trasmettere forza e coraggio.",
       "img": "napoleone"
     },
     {
@@ -555,14 +555,14 @@
   ],
   "canova": [
     {
-      "q": "Quale arte praticava Antonio Canova?",
-      "a": "La scultura",
+      "q": "Quale obiettivo distingue soprattutto la scultura di Canova?",
+      "a": "Raggiungere una bellezza ideale e armoniosa",
       "w": [
-        "La pittura di vedute",
-        "La fotografia",
-        "La costruzione di teatri"
+        "Raccontare un delitto politico",
+        "Riprodurre fedelmente una città",
+        "Celebrare la ricchezza delle decorazioni"
       ],
-      "why": "Antonio Canova era uno scultore.",
+      "why": "Canova ricerca la bellezza ideale attraverso forme armoniose.",
       "img": "grazie"
     },
     {
@@ -599,36 +599,36 @@
       "img": "grazie"
     },
     {
-      "q": "Quale opera di Canova mostra tre figure femminili?",
-      "a": "Le Tre Grazie",
+      "q": "Quale caratteristica delle Tre Grazie è tipicamente neoclassica?",
+      "a": "L’armonia equilibrata delle figure",
       "w": [
-        "La morte di Marat",
-        "Il giuramento degli Orazi",
-        "Bonaparte valica le Alpi"
+        "La ricchezza delle decorazioni dorate",
+        "La rappresentazione di un gesto di guerra",
+        "Il forte contrasto tra luce e ombra"
       ],
-      "why": "Le Tre Grazie rappresentano tre figure che si abbracciano.",
+      "why": "Le Grazie esprimono armonia e calma, caratteristiche del Neoclassicismo.",
       "img": "grazie"
     },
     {
-      "q": "Quante figure compaiono nelle «Tre Grazie»?",
-      "a": "Tre",
+      "q": "Quale rapporto tra le figure delle Tre Grazie contribuisce all’armonia?",
+      "a": "Le figure sono unite da un abbraccio",
       "w": [
-        "Due",
-        "Quattro",
-        "Cinque"
+        "Le figure sono separate e in contrasto",
+        "Le figure si preparano a combattere",
+        "Le figure si dispongono senza relazione"
       ],
-      "why": "L’opera raffigura tre dee.",
+      "why": "L’abbraccio unisce le figure in una composizione armoniosa.",
       "img": "grazie"
     },
     {
-      "q": "Che cosa fanno le figure delle «Tre Grazie»?",
-      "a": "Si abbracciano",
+      "q": "Perché le Tre Grazie esprimono il bello ideale?",
+      "a": "Le forme sono equilibrate e comunicano serenità",
       "w": [
-        "Combattono",
-        "Attraversano le Alpi",
-        "Scrivono una lettera"
+        "Le forme esaltano la tensione di una battaglia",
+        "Le figure riproducono una scena politica",
+        "Le figure mostrano soprattutto decorazioni preziose"
       ],
-      "why": "Le tre figure sono unite in un abbraccio.",
+      "why": "Canova ricerca forme equilibrate, armonia e calma.",
       "img": "grazie"
     },
     {
@@ -643,14 +643,14 @@
       "img": "grazie"
     },
     {
-      "q": "Quale scultura raffigura la sorella di Napoleone?",
-      "a": "Paolina Borghese",
+      "q": "Come idealizza Canova Paolina Borghese?",
+      "a": "La rappresenta come Venere",
       "w": [
-        "Le Tre Grazie",
-        "La morte di Marat",
-        "Il giuramento degli Orazi"
+        "La rappresenta come una delle donne degli Orazi",
+        "La rappresenta come una viaggiatrice del Grand Tour",
+        "La rappresenta come una figura di un ritratto politico di David"
       ],
-      "why": "Canova ritrae Paolina Borghese, sorella di Napoleone.",
+      "why": "Paolina, sorella di Napoleone, è ritratta come Venere.",
       "img": "paolina"
     },
     {
@@ -676,14 +676,14 @@
       "img": "paolina"
     },
     {
-      "q": "Quale opera mostra una donna distesa?",
-      "a": "Paolina Borghese",
+      "q": "Quale elemento accomuna Paolina Borghese e Le Tre Grazie?",
+      "a": "La ricerca della bellezza ideale",
       "w": [
-        "Le Tre Grazie",
-        "Il giuramento degli Orazi",
-        "Piazza San Marco"
+        "La celebrazione del sacrificio per la patria",
+        "La rappresentazione di città reali",
+        "La decorazione con oro e specchi"
       ],
-      "why": "La scultura Paolina Borghese rappresenta una donna distesa.",
+      "why": "Entrambe le opere mostrano la ricerca neoclassica della bellezza.",
       "img": "paolina"
     },
     {
@@ -775,14 +775,14 @@
       "img": "grazie"
     },
     {
-      "q": "Che cosa viene prima: argilla o gesso?",
-      "a": "Prima l’argilla",
+      "q": "Qual è la sequenza corretta della tecnica di Canova?",
+      "a": "Bozzetto in argilla, modello in gesso, marmo, levigatura",
       "w": [
-        "Prima il gesso e poi l’argilla",
-        "Prima il marmo finito",
-        "Prima la pittura a olio"
+        "Gesso, levigatura, argilla, marmo",
+        "Marmo, argilla, gesso, levigatura",
+        "Argilla, marmo, levigatura, gesso"
       ],
-      "why": "Canova inizia con il bozzetto in argilla, poi crea il gesso.",
+      "why": "Canova parte dal bozzetto, prepara il gesso, trasferisce le misure sul marmo e leviga.",
       "img": "bozzetto"
     },
     {
@@ -819,14 +819,14 @@
       "img": "grazie"
     },
     {
-      "q": "Quale delle seguenti opere è una scultura di Canova?",
-      "a": "Le Tre Grazie",
+      "q": "Quale confronto tra Canova e David è corretto?",
+      "a": "Canova ricerca la bellezza ideale, David anche il valore morale",
       "w": [
-        "Il giuramento degli Orazi",
-        "La morte di Marat",
-        "Piazza San Marco a Venezia"
+        "Canova dipinge vedute, David scolpisce il marmo",
+        "Entrambi cercano soprattutto la decorazione rococò",
+        "Canova celebra Marat, David scolpisce Paolina"
       ],
-      "why": "Le Tre Grazie è una scultura di Antonio Canova.",
+      "why": "Canova ricerca la bellezza ideale; David usa la pittura anche per insegnare valori morali.",
       "img": "grazie"
     }
   ]
