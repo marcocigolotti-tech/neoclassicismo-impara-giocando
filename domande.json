@@ -1,0 +1,833 @@
+{
+  "generale": [
+    {
+      "q": "In quale secolo nasce lo stile Rococò?",
+      "a": "Nel Settecento",
+      "w": [
+        "Nel Cinquecento",
+        "Nel Novecento",
+        "Nel Medioevo"
+      ],
+      "why": "Il Rococò nasce nella prima metà del Settecento.",
+      "img": "versailles"
+    },
+    {
+      "q": "In quale paese nasce il Rococò?",
+      "a": "In Francia",
+      "w": [
+        "In Grecia",
+        "In Egitto",
+        "In America"
+      ],
+      "why": "Il Rococò nasce in Francia.",
+      "img": "versailles"
+    },
+    {
+      "q": "Quali colori sono tipici del Rococò?",
+      "a": "Colori chiari e pastello",
+      "w": [
+        "Solo nero e grigio",
+        "Solo colori scuri",
+        "Solo rosso e nero"
+      ],
+      "why": "Il Rococò usa spesso colori chiari e pastello.",
+      "img": "versailles"
+    },
+    {
+      "q": "Quale elemento si trova spesso nelle decorazioni rococò?",
+      "a": "Conchiglie",
+      "w": [
+        "Semafori",
+        "Grattacieli",
+        "Computer"
+      ],
+      "why": "Le decorazioni rococò usano anche conchiglie, fiori, specchi e oro.",
+      "img": "versailles"
+    },
+    {
+      "q": "Che cosa significa «rocaille»?",
+      "a": "Decorazione con rocce e conchiglie",
+      "w": [
+        "Un tipo di colonna",
+        "Un colore scuro",
+        "Una tecnica di fotografia"
+      ],
+      "why": "La parola rocaille indica decorazioni con rocce, pietre e conchiglie.",
+      "img": "versailles"
+    },
+    {
+      "q": "Che cosa abbonda negli ambienti rococò?",
+      "a": "Specchi e decorazioni dorate",
+      "w": [
+        "Pavimenti di asfalto",
+        "Muri di cemento grezzo",
+        "Finestre senza vetri"
+      ],
+      "why": "Nel Rococò compaiono spesso oro, specchi e decorazioni.",
+      "img": "versailles"
+    },
+    {
+      "q": "A quale reggia francese si ispira la Reggia di Caserta?",
+      "a": "Versailles",
+      "w": [
+        "La Reggia di Venaria",
+        "Il Palazzo dei Papi",
+        "Il Colosseo"
+      ],
+      "why": "La Reggia di Caserta si ispira a Versailles.",
+      "img": "caserta"
+    },
+    {
+      "q": "Quale monumento romano è un esempio di Barocchetto?",
+      "a": "La Fontana di Trevi",
+      "w": [
+        "Il Teatro alla Scala",
+        "Le Tre Grazie",
+        "Il giuramento degli Orazi"
+      ],
+      "why": "La Fontana di Trevi è un esempio di Barocchetto romano.",
+      "img": "trevi"
+    },
+    {
+      "q": "Chi progettò la Fontana di Trevi secondo il materiale?",
+      "a": "Nicola Salvi",
+      "w": [
+        "Antonio Canova",
+        "Jacques-Louis David",
+        "Canaletto"
+      ],
+      "why": "La Fontana di Trevi è un’opera di Nicola Salvi.",
+      "img": "trevi"
+    },
+    {
+      "q": "Quale figura si trova al centro della Fontana di Trevi?",
+      "a": "Oceano",
+      "w": [
+        "Napoleone",
+        "Marat",
+        "Winckelmann"
+      ],
+      "why": "Nella Fontana di Trevi compare Oceano su un carro a conchiglia.",
+      "img": "trevi"
+    },
+    {
+      "q": "Che cosa collega la Scalinata di Trinità dei Monti?",
+      "a": "Piazza di Spagna e la chiesa di Trinità dei Monti",
+      "w": [
+        "Roma e Firenze",
+        "Caserta e Versailles",
+        "Pompei ed Ercolano"
+      ],
+      "why": "La scalinata collega Piazza di Spagna alla chiesa di Trinità dei Monti.",
+      "img": "scalinata"
+    },
+    {
+      "q": "Chi progettò la Scalinata di Trinità dei Monti?",
+      "a": "Francesco De Sanctis",
+      "w": [
+        "Giuseppe Piermarini",
+        "Nicola Salvi",
+        "Johann Winckelmann"
+      ],
+      "why": "La scalinata fu progettata da Francesco De Sanctis.",
+      "img": "scalinata"
+    },
+    {
+      "q": "Che cos’era il Grand Tour?",
+      "a": "Un lungo viaggio di istruzione in Europa",
+      "w": [
+        "Un ballo di corte",
+        "Una gara di cavalli",
+        "Una tecnica di scultura"
+      ],
+      "why": "Il Grand Tour era un lungo viaggio per conoscere arte e tradizioni.",
+      "img": "canaletto"
+    },
+    {
+      "q": "Chi partecipava soprattutto al Grand Tour?",
+      "a": "Giovani ricchi",
+      "w": [
+        "Solo i pittori di corte",
+        "Solo gli operai",
+        "Solo i bambini piccoli"
+      ],
+      "why": "Il Grand Tour era fatto soprattutto da giovani benestanti.",
+      "img": "canaletto"
+    },
+    {
+      "q": "Che cosa rappresentano spesso i quadri del Vedutismo?",
+      "a": "Città e luoghi reali",
+      "w": [
+        "Solo animali fantastici",
+        "Solo sogni astratti",
+        "Solo ritratti di re"
+      ],
+      "why": "Il Vedutismo raffigura vedute di città reali.",
+      "img": "canaletto"
+    },
+    {
+      "q": "Quale pittore è famoso per il Vedutismo?",
+      "a": "Canaletto",
+      "w": [
+        "Canova",
+        "David",
+        "Michelangelo"
+      ],
+      "why": "Canaletto è il pittore più famoso del Vedutismo nel materiale.",
+      "img": "canaletto"
+    },
+    {
+      "q": "Che cos’è un «capriccio» in pittura?",
+      "a": "Un quadro con edifici veri e inventati mescolati",
+      "w": [
+        "Una scultura in marmo",
+        "Un ritratto di Napoleone",
+        "Un quadro senza edifici"
+      ],
+      "why": "Il capriccio unisce architetture di luoghi diversi o inventate.",
+      "img": "capriccio"
+    },
+    {
+      "q": "A che cosa serviva la camera ottica ai pittori?",
+      "a": "A fare bozzetti precisi",
+      "w": [
+        "A scolpire il marmo",
+        "A costruire fontane",
+        "A trasportare statue"
+      ],
+      "why": "La camera ottica proiettava immagini utili per tracciare contorni precisi.",
+      "img": "camera"
+    },
+    {
+      "q": "A quale periodo appartiene il Neoclassicismo nel materiale?",
+      "a": "Circa 1750–1815",
+      "w": [
+        "1000–1100",
+        "1500–1550",
+        "1900–1950"
+      ],
+      "why": "Il materiale colloca il Neoclassicismo circa tra il 1750 e il 1815.",
+      "img": "villa"
+    },
+    {
+      "q": "A quale arte si ispira il Neoclassicismo?",
+      "a": "All’arte greca e romana",
+      "w": [
+        "Solo all’arte medievale",
+        "All’arte dei futuristi",
+        "Solo alla fotografia"
+      ],
+      "why": "Il Neoclassicismo prende a modello l’arte della Grecia e di Roma antiche.",
+      "img": "villa"
+    },
+    {
+      "q": "Quali qualità cerca il Neoclassicismo?",
+      "a": "Ordine, semplicità e armonia",
+      "w": [
+        "Caos e confusione",
+        "Decorazioni senza fine",
+        "Solo oro e specchi"
+      ],
+      "why": "Il Neoclassicismo cerca ordine, semplicità e armonia.",
+      "img": "villa"
+    },
+    {
+      "q": "Quali scoperte aiutarono a conoscere l’arte antica?",
+      "a": "Gli scavi di Pompei ed Ercolano",
+      "w": [
+        "La scoperta del telefono",
+        "La costruzione dei grattacieli",
+        "L’invenzione del cinema"
+      ],
+      "why": "Le scoperte archeologiche di Pompei ed Ercolano favorirono lo studio dell’antico.",
+      "img": "villa"
+    },
+    {
+      "q": "Chi ha spiegato l’idea del «bello ideale»?",
+      "a": "Winckelmann",
+      "w": [
+        "Canaletto",
+        "Nicola Salvi",
+        "Francesco De Sanctis"
+      ],
+      "why": "Per Winckelmann la bellezza ideale nasce migliorando la realtà.",
+      "img": "grazie"
+    },
+    {
+      "q": "Quale stile si diffonde nell’età di Napoleone?",
+      "a": "Stile Impero",
+      "w": [
+        "Stile gotico",
+        "Stile romanico",
+        "Stile futurista"
+      ],
+      "why": "Lo Stile Impero riprende il gusto dell’antica Grecia e di Roma.",
+      "img": "paolina"
+    },
+    {
+      "q": "Chi progettò il Teatro alla Scala di Milano?",
+      "a": "Giuseppe Piermarini",
+      "w": [
+        "Antonio Canova",
+        "Nicola Salvi",
+        "Jacques-Louis David"
+      ],
+      "why": "Il Teatro alla Scala è opera di Giuseppe Piermarini.",
+      "img": "scala"
+    }
+  ],
+  "david": [
+    {
+      "q": "Qual era il lavoro di Jacques-Louis David?",
+      "a": "Pittore",
+      "w": [
+        "Scultore del marmo",
+        "Architetto della Scala",
+        "Vedutista veneziano"
+      ],
+      "why": "Jacques-Louis David era un pittore francese.",
+      "img": "orazi"
+    },
+    {
+      "q": "Di quale movimento artistico David è un grande esponente?",
+      "a": "Neoclassicismo",
+      "w": [
+        "Rococò",
+        "Futurismo",
+        "Gotico"
+      ],
+      "why": "David è uno dei principali pittori neoclassici.",
+      "img": "orazi"
+    },
+    {
+      "q": "Dove nasce David?",
+      "a": "A Parigi",
+      "w": [
+        "A Venezia",
+        "A Milano",
+        "A Caserta"
+      ],
+      "why": "David nasce a Parigi nel 1748.",
+      "img": "orazi"
+    },
+    {
+      "q": "In quale anno nasce David?",
+      "a": "1748",
+      "w": [
+        "1825",
+        "1784",
+        "1802"
+      ],
+      "why": "David nasce nel 1748.",
+      "img": "orazi"
+    },
+    {
+      "q": "In quale città muore David?",
+      "a": "Bruxelles",
+      "w": [
+        "Roma",
+        "Napoli",
+        "Milano"
+      ],
+      "why": "David muore in esilio a Bruxelles nel 1825.",
+      "img": "marat"
+    },
+    {
+      "q": "In quale paese David studia l’arte greca e romana?",
+      "a": "In Italia",
+      "w": [
+        "In America",
+        "In Egitto",
+        "In Russia"
+      ],
+      "why": "Durante il soggiorno a Roma David studia l’arte antica.",
+      "img": "orazi"
+    },
+    {
+      "q": "Quale premio permette a David di studiare a Roma?",
+      "a": "Prix de Rome",
+      "w": [
+        "Premio Nobel",
+        "Gran Premio di Venezia",
+        "Premio Oscar"
+      ],
+      "why": "David vince il Prix de Rome e vive a Roma per cinque anni.",
+      "img": "orazi"
+    },
+    {
+      "q": "Che cosa vuole insegnare David con i suoi quadri di storia?",
+      "a": "Coraggio e dovere",
+      "w": [
+        "Solo il divertimento",
+        "Come costruire palazzi",
+        "Come dipingere paesaggi marini"
+      ],
+      "why": "David usa le storie per trasmettere valori morali come coraggio e sacrificio.",
+      "img": "orazi"
+    },
+    {
+      "q": "Quale quadro rappresenta tre fratelli romani?",
+      "a": "Il giuramento degli Orazi",
+      "w": [
+        "La morte di Marat",
+        "Bonaparte valica le Alpi",
+        "Le Tre Grazie"
+      ],
+      "why": "Nel Giuramento degli Orazi compaiono tre fratelli romani.",
+      "img": "orazi"
+    },
+    {
+      "q": "In quale anno David dipinge «Il giuramento degli Orazi»?",
+      "a": "1784",
+      "w": [
+        "1793",
+        "1801",
+        "1825"
+      ],
+      "why": "Il giuramento degli Orazi è del 1784.",
+      "img": "orazi"
+    },
+    {
+      "q": "Che cosa tiene in mano il padre degli Orazi?",
+      "a": "Le spade",
+      "w": [
+        "Un libro",
+        "Una lettera",
+        "Una corona"
+      ],
+      "why": "Il padre regge le spade davanti ai figli.",
+      "img": "orazi"
+    },
+    {
+      "q": "Che cosa promettono i fratelli Orazi?",
+      "a": "Di combattere per la patria",
+      "w": [
+        "Di partire per il Grand Tour",
+        "Di scolpire il marmo",
+        "Di dipingere Versailles"
+      ],
+      "why": "I fratelli giurano di combattere per la patria fino alla morte.",
+      "img": "orazi"
+    },
+    {
+      "q": "Dove sono le donne nel «Giuramento degli Orazi»?",
+      "a": "A destra",
+      "w": [
+        "In alto sul tetto",
+        "Al centro con le spade",
+        "Non ci sono"
+      ],
+      "why": "A destra le donne della famiglia piangono.",
+      "img": "orazi"
+    },
+    {
+      "q": "Quanti archi compaiono sullo sfondo degli «Orazi»?",
+      "a": "Tre",
+      "w": [
+        "Uno",
+        "Cinque",
+        "Dieci"
+      ],
+      "why": "Lo sfondo è semplice, con tre archi.",
+      "img": "orazi"
+    },
+    {
+      "q": "Dove si trova il punto di fuga degli «Orazi»?",
+      "a": "Nella mano del padre con le spade",
+      "w": [
+        "Nel cielo",
+        "Nel volto di Napoleone",
+        "Sotto la vasca"
+      ],
+      "why": "La prospettiva del pavimento guida verso la mano del padre che tiene le spade.",
+      "img": "orazi"
+    },
+    {
+      "q": "Quale opera racconta l’uccisione di un rivoluzionario?",
+      "a": "La morte di Marat",
+      "w": [
+        "Le Tre Grazie",
+        "Il giuramento degli Orazi",
+        "Piazza San Marco"
+      ],
+      "why": "La morte di Marat raffigura il rivoluzionario ucciso.",
+      "img": "marat"
+    },
+    {
+      "q": "In quale anno viene dipinta «La morte di Marat»?",
+      "a": "1793",
+      "w": [
+        "1784",
+        "1750",
+        "1815"
+      ],
+      "why": "La morte di Marat è del 1793.",
+      "img": "marat"
+    },
+    {
+      "q": "Dove si trova Marat nel dipinto?",
+      "a": "Nella vasca da bagno",
+      "w": [
+        "Su un cavallo",
+        "Davanti a tre archi",
+        "Su una scalinata"
+      ],
+      "why": "David mostra Marat nella vasca da bagno.",
+      "img": "marat"
+    },
+    {
+      "q": "Chi uccide Marat?",
+      "a": "Charlotte Corday",
+      "w": [
+        "Paolina Borghese",
+        "Antonio Canova",
+        "Canaletto"
+      ],
+      "why": "Marat viene ucciso da Charlotte Corday.",
+      "img": "marat"
+    },
+    {
+      "q": "Quale oggetto tiene Marat in mano?",
+      "a": "Una lettera",
+      "w": [
+        "Una spada",
+        "Uno specchio",
+        "Un compasso"
+      ],
+      "why": "Marat tiene la lettera dell’inganno.",
+      "img": "marat"
+    },
+    {
+      "q": "Che cosa si trova a terra nella «Morte di Marat»?",
+      "a": "Un coltello",
+      "w": [
+        "Una corona",
+        "Una ghirlanda",
+        "Una tavolozza d’oro"
+      ],
+      "why": "A terra è visibile il coltello.",
+      "img": "marat"
+    },
+    {
+      "q": "A quale figura sacra fa pensare il braccio di Marat?",
+      "a": "Al Cristo della Pietà",
+      "w": [
+        "A Oceano della Fontana di Trevi",
+        "A una delle Tre Grazie",
+        "A Venere"
+      ],
+      "why": "Il braccio ricorda la Pietà di Michelangelo: Marat è raffigurato come un «Cristo laico».",
+      "img": "marat"
+    },
+    {
+      "q": "Chi viene ritratto in «Bonaparte valica le Alpi»?",
+      "a": "Napoleone",
+      "w": [
+        "Marat",
+        "Il padre degli Orazi",
+        "Canova"
+      ],
+      "why": "David raffigura Napoleone mentre attraversa le Alpi.",
+      "img": "napoleone"
+    },
+    {
+      "q": "Su quale animale appare Napoleone nel dipinto?",
+      "a": "Un cavallo rampante",
+      "w": [
+        "Un mulo fermo",
+        "Un leone",
+        "Un elefante"
+      ],
+      "why": "Nel dipinto è su un cavallo rampante; nella realtà attraversò le Alpi su un mulo.",
+      "img": "napoleone"
+    },
+    {
+      "q": "A che cosa serve il ritratto eroico di Napoleone?",
+      "a": "A fare propaganda",
+      "w": [
+        "A insegnare scultura",
+        "A mostrare una veduta",
+        "A decorare una fontana"
+      ],
+      "why": "David idealizza Napoleone per farlo apparire forte e coraggioso.",
+      "img": "napoleone"
+    }
+  ],
+  "canova": [
+    {
+      "q": "Quale arte praticava Antonio Canova?",
+      "a": "La scultura",
+      "w": [
+        "La pittura di vedute",
+        "La fotografia",
+        "La costruzione di teatri"
+      ],
+      "why": "Antonio Canova era uno scultore.",
+      "img": "grazie"
+    },
+    {
+      "q": "A quale movimento artistico appartiene Canova?",
+      "a": "Neoclassicismo",
+      "w": [
+        "Futurismo",
+        "Gotico",
+        "Impressionismo"
+      ],
+      "why": "Canova è uno dei protagonisti della scultura neoclassica.",
+      "img": "grazie"
+    },
+    {
+      "q": "Quale materiale usa soprattutto Canova per le sue opere?",
+      "a": "Marmo bianco",
+      "w": [
+        "Vetro colorato",
+        "Cartone",
+        "Terracotta smaltata"
+      ],
+      "why": "Il materiale presenta il marmo bianco lavorato da Canova.",
+      "img": "grazie"
+    },
+    {
+      "q": "Come appare il marmo dopo la levigatura di Canova?",
+      "a": "Liscio e morbido",
+      "w": [
+        "Ruvido e spigoloso",
+        "Colorato a strisce",
+        "Coperto di specchi"
+      ],
+      "why": "Canova leviga il marmo per renderlo liscio e dall’aspetto morbido.",
+      "img": "grazie"
+    },
+    {
+      "q": "Quale opera di Canova mostra tre figure femminili?",
+      "a": "Le Tre Grazie",
+      "w": [
+        "La morte di Marat",
+        "Il giuramento degli Orazi",
+        "Bonaparte valica le Alpi"
+      ],
+      "why": "Le Tre Grazie rappresentano tre figure che si abbracciano.",
+      "img": "grazie"
+    },
+    {
+      "q": "Quante figure compaiono nelle «Tre Grazie»?",
+      "a": "Tre",
+      "w": [
+        "Due",
+        "Quattro",
+        "Cinque"
+      ],
+      "why": "L’opera raffigura tre dee.",
+      "img": "grazie"
+    },
+    {
+      "q": "Che cosa fanno le figure delle «Tre Grazie»?",
+      "a": "Si abbracciano",
+      "w": [
+        "Combattono",
+        "Attraversano le Alpi",
+        "Scrivono una lettera"
+      ],
+      "why": "Le tre figure sono unite in un abbraccio.",
+      "img": "grazie"
+    },
+    {
+      "q": "Quale sensazione comunicano «Le Tre Grazie»?",
+      "a": "Armonia e calma",
+      "w": [
+        "Paura e disordine",
+        "Rabbia e violenza",
+        "Velocità e caos"
+      ],
+      "why": "Le Tre Grazie esprimono armonia e calma.",
+      "img": "grazie"
+    },
+    {
+      "q": "Quale scultura raffigura la sorella di Napoleone?",
+      "a": "Paolina Borghese",
+      "w": [
+        "Le Tre Grazie",
+        "La morte di Marat",
+        "Il giuramento degli Orazi"
+      ],
+      "why": "Canova ritrae Paolina Borghese, sorella di Napoleone.",
+      "img": "paolina"
+    },
+    {
+      "q": "Come è rappresentata Paolina Borghese?",
+      "a": "Come Venere",
+      "w": [
+        "Come Oceano",
+        "Come Marat",
+        "Come uno degli Orazi"
+      ],
+      "why": "Canova rappresenta Paolina come la dea Venere.",
+      "img": "paolina"
+    },
+    {
+      "q": "Chi era Paolina Borghese?",
+      "a": "La sorella di Napoleone",
+      "w": [
+        "La madre di David",
+        "La sorella di Marat",
+        "Una pittrice vedutista"
+      ],
+      "why": "Nel materiale Paolina Borghese è indicata come sorella di Napoleone.",
+      "img": "paolina"
+    },
+    {
+      "q": "Quale opera mostra una donna distesa?",
+      "a": "Paolina Borghese",
+      "w": [
+        "Le Tre Grazie",
+        "Il giuramento degli Orazi",
+        "Piazza San Marco"
+      ],
+      "why": "La scultura Paolina Borghese rappresenta una donna distesa.",
+      "img": "paolina"
+    },
+    {
+      "q": "Qual è il primo passaggio del lavoro di Canova?",
+      "a": "Un piccolo bozzetto in argilla",
+      "w": [
+        "Levigare subito il marmo",
+        "Dipingere un quadro a olio",
+        "Usare una camera ottica"
+      ],
+      "why": "Canova inizia con piccoli modelli in argilla.",
+      "img": "canova-pagina"
+    },
+    {
+      "q": "Che cos’è un bozzetto?",
+      "a": "Un piccolo modello preparatorio",
+      "w": [
+        "Una grande fontana",
+        "Un dipinto di città",
+        "Una fotografia"
+      ],
+      "why": "Il bozzetto è il modello iniziale fatto in argilla.",
+      "img": "canova-pagina"
+    },
+    {
+      "q": "Dopo il bozzetto in argilla, quale modello prepara Canova?",
+      "a": "Un modello grande in gesso",
+      "w": [
+        "Un ritratto su tela",
+        "Una camera ottica",
+        "Una scalinata"
+      ],
+      "why": "Dopo l’argilla prepara un modello in gesso a grandezza definitiva.",
+      "img": "canova-pagina"
+    },
+    {
+      "q": "A cosa servono i chiodini nel modello in gesso?",
+      "a": "A segnare punti di riferimento",
+      "w": [
+        "A decorare la statua",
+        "A colorare il marmo",
+        "A fissare uno specchio"
+      ],
+      "why": "I chiodini sono punti di riferimento per trasferire le misure.",
+      "img": "canova-pagina"
+    },
+    {
+      "q": "Quale strumento aiuta a trasferire le misure sul marmo?",
+      "a": "Il telaio metrato",
+      "w": [
+        "La camera ottica",
+        "Il pennello",
+        "La macchina fotografica"
+      ],
+      "why": "Il telaio metrato serve a riportare le misure del gesso sul marmo.",
+      "img": "canova-pagina"
+    },
+    {
+      "q": "Quale altro strumento usa Canova con il telaio metrato?",
+      "a": "I compassi",
+      "w": [
+        "Gli specchi",
+        "Le spade",
+        "Le lenti della camera ottica"
+      ],
+      "why": "Il materiale indica i compassi per riportare le misure.",
+      "img": "canova-pagina"
+    },
+    {
+      "q": "Qual è l’ultima fase del lavoro di Canova?",
+      "a": "La levigatura del marmo",
+      "w": [
+        "Il Grand Tour",
+        "La preparazione delle spade",
+        "La costruzione del teatro"
+      ],
+      "why": "La levigatura finale rende il marmo liscio.",
+      "img": "grazie"
+    },
+    {
+      "q": "Chi esegue la levigatura finale delle sculture?",
+      "a": "Il maestro Canova",
+      "w": [
+        "Canaletto",
+        "Jacques-Louis David",
+        "Giuseppe Piermarini"
+      ],
+      "why": "Nel materiale la levigatura finale è riservata al maestro.",
+      "img": "grazie"
+    },
+    {
+      "q": "Che cosa viene prima: argilla o gesso?",
+      "a": "Prima l’argilla",
+      "w": [
+        "Prima il gesso e poi l’argilla",
+        "Prima il marmo finito",
+        "Prima la pittura a olio"
+      ],
+      "why": "Canova inizia con il bozzetto in argilla, poi crea il gesso.",
+      "img": "canova-pagina"
+    },
+    {
+      "q": "Quale modello usa Canova per copiare le misure?",
+      "a": "Quello in gesso",
+      "w": [
+        "Un quadro di David",
+        "Una veduta di Canaletto",
+        "La Fontana di Trevi"
+      ],
+      "why": "Le misure sono prese dal modello in gesso con i chiodini.",
+      "img": "canova-pagina"
+    },
+    {
+      "q": "Che cosa cercano le figure scolpite da Canova?",
+      "a": "Bellezza e armonia",
+      "w": [
+        "Disordine e confusione",
+        "Prospettive di città",
+        "Decorazioni rococò d’oro"
+      ],
+      "why": "Le sue sculture mostrano bellezza e armonia del Neoclassicismo.",
+      "img": "grazie"
+    },
+    {
+      "q": "A quale idea neoclassica si collegano le sculture di Canova?",
+      "a": "Al bello ideale",
+      "w": [
+        "Alla camera ottica",
+        "Al Vedutismo",
+        "Al capriccio pittorico"
+      ],
+      "why": "Il bello ideale indica una bellezza perfezionata dall’artista.",
+      "img": "grazie"
+    },
+    {
+      "q": "Quale delle seguenti opere è una scultura di Canova?",
+      "a": "Le Tre Grazie",
+      "w": [
+        "Il giuramento degli Orazi",
+        "La morte di Marat",
+        "Piazza San Marco a Venezia"
+      ],
+      "why": "Le Tre Grazie è una scultura di Antonio Canova.",
+      "img": "grazie"
+    }
+  ]
+}
